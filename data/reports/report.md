@@ -4,8 +4,8 @@
 ## Dataset Summary
 | Metric | Value |
 |--------|-------|
-| Total records | 80,159 |
-| Date range | 2026-03-22 to 2026-12-24 |
+| Total records | 80,491 |
+| Date range | 2026-03-22 to 2026-12-26 |
 | Libraries | bellevue, issaquah, kingsgate, redmond, sammamish, woodinville |
 | Missing `created` (affects lead time) | 4,823 (6%) |
 
@@ -17,20 +17,20 @@
 | Wednesday | 13,274 |
 | Thursday | 5,764 |
 | Friday | 13,191 |
-| Saturday | 9,189 |
+| Saturday | 9,521 |
 | Sunday | 9,382 |
 
 ## Booking Volume by Hour (All Libraries)
 | Hour | Bookings |
 |------|---------|
 | 10am | 5,947 |
-| 11am | 10,578 |
-| 12pm | 10,574 |
-| 1pm | 10,576 |
-| 2pm | 10,341 |
-| 3pm | 10,261 |
-| 4pm | 10,619 |
-| 5pm | 6,895 |
+| 11am | 10,647 |
+| 12pm | 10,630 |
+| 1pm | 10,622 |
+| 2pm | 10,387 |
+| 3pm | 10,303 |
+| 4pm | 10,663 |
+| 5pm | 6,924 |
 | 6pm | 2,860 |
 | 7pm | 1,508 |
 
@@ -41,14 +41,14 @@
 
 | Library | Median days | p25 | p75 | p90 | % same-day | N (direct / lower-bound) |
 |---------|------------|-----|-----|-----|------------|--------------------------|
-| bellevue | 28.0 | 28.0 | 28.0 | 28.0 | 0.0% | 58857 (55155 / 3702) |
-| issaquah | 28.0 | 7.5 | 28.0 | 28.0 | 15.2% | 495 (463 / 32) |
-| kingsgate | 28.0 | 9.8 | 28.0 | 28.0 | 17.8% | 512 (483 / 29) |
-| redmond | 28.0 | 28.0 | 28.0 | 28.0 | 0.9% | 13311 (12459 / 852) |
-| sammamish | 7.0 | 7.0 | 7.0 | 7.0 | 1.7% | 6565 (6387 / 178) |
-| woodinville | 28.0 | 6.0 | 28.0 | 28.0 | 19.3% | 419 (389 / 30) |
+| bellevue | 28.0 | 28.0 | 28.0 | 28.0 | 0.0% | 59082 (55380 / 3702) |
+| issaquah | 28.0 | 7.8 | 28.0 | 28.0 | 15.1% | 496 (464 / 32) |
+| kingsgate | 28.0 | 10.0 | 28.0 | 28.0 | 17.7% | 513 (484 / 29) |
+| redmond | 28.0 | 28.0 | 28.0 | 28.0 | 0.9% | 13392 (12540 / 852) |
+| sammamish | 7.0 | 7.0 | 7.0 | 7.0 | 1.7% | 6587 (6409 / 178) |
+| woodinville | 28.0 | 6.0 | 28.0 | 28.0 | 19.2% | 421 (391 / 30) |
 
-*80,159 bookings total — 75,336 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
+*80,491 bookings total — 75,668 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
 
 ## Day × Hour Heatmap (Booking Counts)
 | Day | 10am | 11am | 12pm | 1pm | 2pm | 3pm | 4pm | 5pm | 6pm | 7pm |
@@ -58,11 +58,11 @@
 | Wednesday | 492 | 1622 | 1783 | 1467 | 1492 | 1459 | 1542 | 1345 | 1355 | 717 |
 | Thursday | 976 | 509 | 687 | 749 | 758 | 788 | 853 | 444 | 0 | 0 |
 | Friday | 2056 | 1621 | 1694 | 1710 | 1715 | 1750 | 1727 | 918 | 0 | 0 |
-| Saturday | 0 | 1857 | 1388 | 1301 | 1233 | 1153 | 1375 | 882 | 0 | 0 |
+| Saturday | 0 | 1926 | 1444 | 1347 | 1279 | 1195 | 1419 | 911 | 0 | 0 |
 | Sunday | 0 | 2003 | 1439 | 1407 | 1239 | 1237 | 1319 | 738 | 0 | 0 |
 
 ## Saturday Availability Windows
-*Based on 38 Saturdays observed (2026-03-28 to 2026-12-19):*
+*Based on 39 Saturdays observed (2026-03-28 to 2026-12-26):*
 
 ### Redmond
 **East Meeting Room 1**
@@ -109,10 +109,10 @@
 | Hour | Booking rate | Status |
 |------|-------------|--------|
 | 11am | 74% | ⚠️ Usually taken |
-| 12pm | 68% | 🟡 Moderate demand |
-| 1pm | 63% | 🟡 Moderate demand |
-| 2pm | 37% | 🟡 Moderate demand |
-| 3pm | 34% | 🟡 Moderate demand |
+| 12pm | 69% | 🟡 Moderate demand |
+| 1pm | 64% | 🟡 Moderate demand |
+| 2pm | 38% | 🟡 Moderate demand |
+| 3pm | 36% | 🟡 Moderate demand |
 | 4pm | 74% | ⚠️ Usually taken |
 | 5pm | 79% | ⚠️ Usually taken |
 
@@ -135,12 +135,12 @@
 
 | Hour | Booking rate | Status |
 |------|-------------|--------|
-| 11am | 58% | 🟡 Moderate demand |
+| 11am | 59% | 🟡 Moderate demand |
 | 12pm | 26% | ✅ Often available |
-| 1pm | 24% | ✅ Often available |
-| 2pm | 24% | ✅ Often available |
-| 3pm | 29% | ✅ Often available |
-| 4pm | 39% | 🟡 Moderate demand |
+| 1pm | 23% | ✅ Often available |
+| 2pm | 23% | ✅ Often available |
+| 3pm | 28% | ✅ Often available |
+| 4pm | 38% | 🟡 Moderate demand |
 | 5pm | 79% | ⚠️ Usually taken |
 
 **Typical lead time at Woodinville:** median 28.0 days, p90 28.0 days
@@ -150,12 +150,12 @@
 
 | Hour | Booking rate | Status |
 |------|-------------|--------|
-| 11am | 68% | 🟡 Moderate demand |
-| 12pm | 58% | 🟡 Moderate demand |
-| 1pm | 18% | ✅ Often available |
-| 2pm | 39% | 🟡 Moderate demand |
-| 3pm | 45% | 🟡 Moderate demand |
-| 4pm | 53% | 🟡 Moderate demand |
+| 11am | 69% | 🟡 Moderate demand |
+| 12pm | 59% | 🟡 Moderate demand |
+| 1pm | 21% | ✅ Often available |
+| 2pm | 41% | 🟡 Moderate demand |
+| 3pm | 46% | 🟡 Moderate demand |
+| 4pm | 54% | 🟡 Moderate demand |
 | 5pm | 82% | ⚠️ Usually taken |
 
 **Typical lead time at Kingsgate:** median 28.0 days, p90 28.0 days
@@ -165,13 +165,13 @@
 
 | Hour | Booking rate | Status |
 |------|-------------|--------|
-| 11am | 63% | 🟡 Moderate demand |
-| 12pm | 63% | 🟡 Moderate demand |
-| 1pm | 53% | 🟡 Moderate demand |
-| 2pm | 42% | 🟡 Moderate demand |
-| 3pm | 42% | 🟡 Moderate demand |
-| 4pm | 55% | 🟡 Moderate demand |
-| 5pm | 58% | 🟡 Moderate demand |
+| 11am | 64% | 🟡 Moderate demand |
+| 12pm | 64% | 🟡 Moderate demand |
+| 1pm | 54% | 🟡 Moderate demand |
+| 2pm | 44% | 🟡 Moderate demand |
+| 3pm | 44% | 🟡 Moderate demand |
+| 4pm | 56% | 🟡 Moderate demand |
+| 5pm | 59% | 🟡 Moderate demand |
 
 **Typical lead time at Issaquah:** median 28.0 days, p90 28.0 days
 
@@ -242,17 +242,17 @@
 ## Booking Frequency by Library
 | Library | Bookings |
 |---------|---------|
-| bellevue | 58,857 |
-| redmond | 13,311 |
-| sammamish | 6,565 |
-| kingsgate | 512 |
-| issaquah | 495 |
-| woodinville | 419 |
+| bellevue | 59,082 |
+| redmond | 13,392 |
+| sammamish | 6,587 |
+| kingsgate | 513 |
+| issaquah | 496 |
+| woodinville | 421 |
 
 ## Data Quality Notes
-- Total records: 80,159
+- Total records: 80,491
 - Records missing `created` timestamp: 4,823
 - Lead time coverage: 100% of records have lead time data (direct or inferred)
-- Fresh-caught bookings (lead time accurate ±12h): 75,336
+- Fresh-caught bookings (lead time accurate ±12h): 75,668
 - Initial-batch bookings (lead time is lower bound — true lead may be longer): 4,823
 - Data maturity: 94% fresh — grows toward 100% as initial batch ages out
