@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:58:41.847871",
-  "total_records": 80827,
+  "generated_at": "2026-11-30T03:50:50.263987",
+  "total_records": 80830,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -545,8 +545,8 @@
     },
     {
       "library": "redmond",
-      "n": 13440,
-      "n_direct": 12588,
+      "n": 13443,
+      "n_direct": 12591,
       "n_lb": 852,
       "median_days": 28.0,
       "p25": 28.0,
