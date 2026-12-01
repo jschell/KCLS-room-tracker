@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T05:19:35.533275",
-  "total_records": 81219,
+  "generated_at": "2026-12-01T11:20:23.574731",
+  "total_records": 81749,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -12,7 +12,7 @@
   ],
   "date_range": {
     "min": "2026-03-22",
-    "max": "2026-12-28"
+    "max": "2026-12-29"
   },
   "saturday_windows": {
     "redmond": {
@@ -512,8 +512,8 @@
   "lead_time_summary": [
     {
       "library": "bellevue",
-      "n": 59617,
-      "n_direct": 55915,
+      "n": 60002,
+      "n_direct": 56300,
       "n_lb": 3702,
       "median_days": 28.0,
       "p25": 28.0,
@@ -523,30 +523,30 @@
     },
     {
       "library": "issaquah",
-      "n": 499,
-      "n_direct": 467,
+      "n": 500,
+      "n_direct": 468,
       "n_lb": 32,
       "median_days": 28.0,
-      "p25": 7.5,
+      "p25": 7.8,
       "p75": 28.0,
       "p90": 28.0,
       "pct_same_day": 15.2
     },
     {
       "library": "kingsgate",
-      "n": 516,
-      "n_direct": 487,
+      "n": 519,
+      "n_direct": 490,
       "n_lb": 29,
       "median_days": 28.0,
       "p25": 10.0,
       "p75": 28.0,
       "p90": 28.0,
-      "pct_same_day": 17.6
+      "pct_same_day": 17.7
     },
     {
       "library": "redmond",
-      "n": 13536,
-      "n_direct": 12684,
+      "n": 13635,
+      "n_direct": 12783,
       "n_lb": 852,
       "median_days": 28.0,
       "p25": 28.0,
@@ -556,25 +556,25 @@
     },
     {
       "library": "sammamish",
-      "n": 6629,
-      "n_direct": 6451,
+      "n": 6669,
+      "n_direct": 6491,
       "n_lb": 178,
       "median_days": 7.0,
       "p25": 7.0,
       "p75": 7.0,
       "p90": 7.0,
-      "pct_same_day": 1.7
+      "pct_same_day": 1.6
     },
     {
       "library": "woodinville",
-      "n": 422,
-      "n_direct": 392,
+      "n": 424,
+      "n_direct": 394,
       "n_lb": 30,
       "median_days": 28.0,
-      "p25": 6.2,
+      "p25": 6.0,
       "p75": 28.0,
       "p90": 28.0,
-      "pct_same_day": 19.2
+      "pct_same_day": 19.3
     }
   ]
 }
