@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T03:50:40.153819",
-  "total_records": 81750,
+  "generated_at": "2026-12-02T12:47:29.542740",
+  "total_records": 82257,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -12,7 +12,7 @@
   ],
   "date_range": {
     "min": "2026-03-22",
-    "max": "2026-12-29"
+    "max": "2026-12-30"
   },
   "saturday_windows": {
     "redmond": {
@@ -512,8 +512,8 @@
   "lead_time_summary": [
     {
       "library": "bellevue",
-      "n": 60002,
-      "n_direct": 56300,
+      "n": 60352,
+      "n_direct": 56650,
       "n_lb": 3702,
       "median_days": 28.0,
       "p25": 28.0,
@@ -523,30 +523,30 @@
     },
     {
       "library": "issaquah",
-      "n": 500,
-      "n_direct": 468,
+      "n": 501,
+      "n_direct": 469,
       "n_lb": 32,
       "median_days": 28.0,
-      "p25": 7.8,
+      "p25": 8.0,
       "p75": 28.0,
       "p90": 28.0,
       "pct_same_day": 15.2
     },
     {
       "library": "kingsgate",
-      "n": 520,
-      "n_direct": 491,
+      "n": 522,
+      "n_direct": 493,
       "n_lb": 29,
       "median_days": 28.0,
       "p25": 10.0,
       "p75": 28.0,
       "p90": 28.0,
-      "pct_same_day": 17.7
+      "pct_same_day": 17.8
     },
     {
       "library": "redmond",
-      "n": 13635,
-      "n_direct": 12783,
+      "n": 13752,
+      "n_direct": 12900,
       "n_lb": 852,
       "median_days": 28.0,
       "p25": 28.0,
@@ -556,8 +556,8 @@
     },
     {
       "library": "sammamish",
-      "n": 6669,
-      "n_direct": 6491,
+      "n": 6703,
+      "n_direct": 6525,
       "n_lb": 178,
       "median_days": 7.0,
       "p25": 7.0,
@@ -567,14 +567,14 @@
     },
     {
       "library": "woodinville",
-      "n": 424,
-      "n_direct": 394,
+      "n": 427,
+      "n_direct": 397,
       "n_lb": 30,
       "median_days": 28.0,
-      "p25": 6.0,
+      "p25": 6.5,
       "p75": 28.0,
       "p90": 28.0,
-      "pct_same_day": 19.3
+      "pct_same_day": 19.2
     }
   ]
 }
