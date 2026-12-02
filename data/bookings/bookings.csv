@@ -81748,3 +81748,4 @@ fetch_date,booking_date,day_of_week,library,space_name,space_id,booking_id,title
 2026-12-01,2026-12-29,Tuesday,bellevue,Meeting Room 5,17227,grid_17227_202612291900,,19:00,19:30,0.5,2026-12-01,28,grid_inferred
 2026-12-01,2026-12-29,Tuesday,bellevue,Meeting Room 5,17227,grid_17227_202612291900,,19:00,19:30,0.5,2026-12-01,28,grid_inferred
 2026-12-01,2026-12-29,Tuesday,bellevue,Meeting Room 5,17227,grid_17227_202612291900,,19:00,19:30,0.5,2026-12-01,28,grid_inferred
+2026-12-02,2026-12-16,Wednesday,kingsgate,Meeting Room,17268,grid_17268_202612161330,,13:30,17:30,4.0,2026-12-02,14,grid_inferred

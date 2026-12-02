@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T11:20:23.574731",
-  "total_records": 81749,
+  "generated_at": "2026-12-02T03:50:40.153819",
+  "total_records": 81750,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -534,8 +534,8 @@
     },
     {
       "library": "kingsgate",
-      "n": 519,
-      "n_direct": 490,
+      "n": 520,
+      "n_direct": 491,
       "n_lb": 29,
       "median_days": 28.0,
       "p25": 10.0,
