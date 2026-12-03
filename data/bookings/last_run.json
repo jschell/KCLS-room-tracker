@@ -1,9 +1,9 @@
 {
   "run_date": "2026-12-03",
-  "run_time": "16:57:57",
+  "run_time": "21:53:51",
   "range_start": "2026-12-03",
   "range_end": "2027-01-01",
-  "total_fetched": 6026,
+  "total_fetched": 5980,
   "new_written": 0,
   "libraries_scraped": [
     "redmond",
