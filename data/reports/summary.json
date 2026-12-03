@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T17:55:56.627089",
-  "total_records": 82259,
+  "generated_at": "2026-12-03T08:34:04.362916",
+  "total_records": 82474,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -12,7 +12,7 @@
   ],
   "date_range": {
     "min": "2026-03-22",
-    "max": "2026-12-30"
+    "max": "2026-12-31"
   },
   "saturday_windows": {
     "redmond": {
@@ -512,8 +512,8 @@
   "lead_time_summary": [
     {
       "library": "bellevue",
-      "n": 60352,
-      "n_direct": 56650,
+      "n": 60432,
+      "n_direct": 56730,
       "n_lb": 3702,
       "median_days": 28.0,
       "p25": 28.0,
@@ -523,30 +523,30 @@
     },
     {
       "library": "issaquah",
-      "n": 501,
-      "n_direct": 469,
+      "n": 504,
+      "n_direct": 472,
       "n_lb": 32,
       "median_days": 28.0,
-      "p25": 8.0,
+      "p25": 7.8,
       "p75": 28.0,
       "p90": 28.0,
-      "pct_same_day": 15.2
+      "pct_same_day": 15.3
     },
     {
       "library": "kingsgate",
-      "n": 522,
-      "n_direct": 493,
+      "n": 524,
+      "n_direct": 495,
       "n_lb": 29,
       "median_days": 28.0,
-      "p25": 10.0,
+      "p25": 9.8,
       "p75": 28.0,
       "p90": 28.0,
-      "pct_same_day": 17.8
+      "pct_same_day": 17.9
     },
     {
       "library": "redmond",
-      "n": 13752,
-      "n_direct": 12900,
+      "n": 13845,
+      "n_direct": 12993,
       "n_lb": 852,
       "median_days": 28.0,
       "p25": 28.0,
@@ -556,8 +556,8 @@
     },
     {
       "library": "sammamish",
-      "n": 6705,
-      "n_direct": 6527,
+      "n": 6740,
+      "n_direct": 6562,
       "n_lb": 178,
       "median_days": 7.0,
       "p25": 7.0,
@@ -567,14 +567,14 @@
     },
     {
       "library": "woodinville",
-      "n": 427,
-      "n_direct": 397,
+      "n": 429,
+      "n_direct": 399,
       "n_lb": 30,
       "median_days": 28.0,
-      "p25": 6.5,
+      "p25": 6.0,
       "p75": 28.0,
       "p90": 28.0,
-      "pct_same_day": 19.2
+      "pct_same_day": 19.3
     }
   ]
 }
