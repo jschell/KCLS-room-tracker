@@ -4,8 +4,8 @@
 ## Dataset Summary
 | Metric | Value |
 |--------|-------|
-| Total records | 82,913 |
-| Date range | 2026-03-22 to 2027-01-01 |
+| Total records | 83,267 |
+| Date range | 2026-03-22 to 2027-01-02 |
 | Libraries | bellevue, issaquah, kingsgate, redmond, sammamish, woodinville |
 | Missing `created` (affects lead time) | 4,823 (6%) |
 
@@ -17,20 +17,20 @@
 | Wednesday | 13,787 |
 | Thursday | 5,973 |
 | Friday | 13,627 |
-| Saturday | 9,521 |
+| Saturday | 9,875 |
 | Sunday | 9,723 |
 
 ## Booking Volume by Hour (All Libraries)
 | Hour | Bookings |
 |------|---------|
 | 10am | 6,262 |
-| 11am | 10,951 |
-| 12pm | 10,917 |
-| 1pm | 10,904 |
-| 2pm | 10,667 |
-| 3pm | 10,590 |
-| 4pm | 10,954 |
-| 5pm | 7,131 |
+| 11am | 11,020 |
+| 12pm | 10,973 |
+| 1pm | 10,954 |
+| 2pm | 10,718 |
+| 3pm | 10,636 |
+| 4pm | 11,008 |
+| 5pm | 7,159 |
 | 6pm | 2,973 |
 | 7pm | 1,564 |
 
@@ -41,14 +41,14 @@
 
 | Library | Median days | p25 | p75 | p90 | % same-day | N (direct / lower-bound) |
 |---------|------------|-----|-----|-----|------------|--------------------------|
-| bellevue | 28.0 | 28.0 | 28.0 | 28.0 | 0.0% | 60737 (57035 / 3702) |
-| issaquah | 28.0 | 7.5 | 28.0 | 28.0 | 15.4% | 507 (475 / 32) |
-| kingsgate | 28.0 | 9.2 | 28.0 | 28.0 | 18.1% | 526 (497 / 29) |
-| redmond | 28.0 | 28.0 | 28.0 | 28.0 | 0.9% | 13938 (13086 / 852) |
-| sammamish | 7.0 | 7.0 | 7.0 | 7.0 | 1.6% | 6772 (6594 / 178) |
-| woodinville | 28.0 | 6.0 | 28.0 | 28.0 | 19.4% | 433 (403 / 30) |
+| bellevue | 28.0 | 28.0 | 28.0 | 28.0 | 0.0% | 61002 (57300 / 3702) |
+| issaquah | 28.0 | 7.8 | 28.0 | 28.0 | 15.4% | 508 (476 / 32) |
+| kingsgate | 28.0 | 9.8 | 28.0 | 28.0 | 18.0% | 528 (499 / 29) |
+| redmond | 28.0 | 28.0 | 28.0 | 28.0 | 0.9% | 14001 (13149 / 852) |
+| sammamish | 7.0 | 7.0 | 7.0 | 7.0 | 1.6% | 6794 (6616 / 178) |
+| woodinville | 28.0 | 6.0 | 28.0 | 28.0 | 19.4% | 434 (404 / 30) |
 
-*82,913 bookings total — 78,090 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
+*83,267 bookings total — 78,444 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
 
 ## Day × Hour Heatmap (Booking Counts)
 | Day | 10am | 11am | 12pm | 1pm | 2pm | 3pm | 4pm | 5pm | 6pm | 7pm |
@@ -58,11 +58,11 @@
 | Wednesday | 561 | 1668 | 1829 | 1514 | 1543 | 1516 | 1599 | 1401 | 1411 | 745 |
 | Thursday | 1015 | 535 | 713 | 776 | 784 | 814 | 879 | 457 | 0 | 0 |
 | Friday | 2125 | 1677 | 1750 | 1766 | 1771 | 1809 | 1783 | 946 | 0 | 0 |
-| Saturday | 0 | 1926 | 1444 | 1347 | 1279 | 1195 | 1419 | 911 | 0 | 0 |
+| Saturday | 0 | 1995 | 1500 | 1397 | 1330 | 1241 | 1473 | 939 | 0 | 0 |
 | Sunday | 0 | 2067 | 1485 | 1457 | 1291 | 1287 | 1370 | 766 | 0 | 0 |
 
 ## Saturday Availability Windows
-*Based on 39 Saturdays observed (2026-03-28 to 2026-12-26):*
+*Based on 40 Saturdays observed (2026-03-28 to 2027-01-02):*
 
 ### Redmond
 **East Meeting Room 1**
@@ -72,10 +72,10 @@
 | 11am | 92% | ⚠️ Usually taken |
 | 12pm | 92% | ⚠️ Usually taken |
 | 1pm | 92% | ⚠️ Usually taken |
-| 2pm | 97% | ⚠️ Usually taken |
+| 2pm | 98% | ⚠️ Usually taken |
 | 3pm | 92% | ⚠️ Usually taken |
-| 4pm | 97% | ⚠️ Usually taken |
-| 5pm | 97% | ⚠️ Usually taken |
+| 4pm | 98% | ⚠️ Usually taken |
+| 5pm | 98% | ⚠️ Usually taken |
 
 **East Meeting Room 2**
 
@@ -84,10 +84,10 @@
 | 11am | 92% | ⚠️ Usually taken |
 | 12pm | 92% | ⚠️ Usually taken |
 | 1pm | 92% | ⚠️ Usually taken |
-| 2pm | 97% | ⚠️ Usually taken |
+| 2pm | 98% | ⚠️ Usually taken |
 | 3pm | 92% | ⚠️ Usually taken |
-| 4pm | 97% | ⚠️ Usually taken |
-| 5pm | 97% | ⚠️ Usually taken |
+| 4pm | 98% | ⚠️ Usually taken |
+| 5pm | 98% | ⚠️ Usually taken |
 
 **Conference Room**
 
@@ -96,10 +96,10 @@
 | 11am | 92% | ⚠️ Usually taken |
 | 12pm | 92% | ⚠️ Usually taken |
 | 1pm | 92% | ⚠️ Usually taken |
-| 2pm | 97% | ⚠️ Usually taken |
+| 2pm | 98% | ⚠️ Usually taken |
 | 3pm | 92% | ⚠️ Usually taken |
-| 4pm | 97% | ⚠️ Usually taken |
-| 5pm | 97% | ⚠️ Usually taken |
+| 4pm | 98% | ⚠️ Usually taken |
+| 5pm | 98% | ⚠️ Usually taken |
 
 **Typical lead time at Redmond:** median 28.0 days, p90 28.0 days
 
@@ -108,13 +108,13 @@
 
 | Hour | Booking rate | Status |
 |------|-------------|--------|
-| 11am | 74% | ⚠️ Usually taken |
-| 12pm | 69% | 🟡 Moderate demand |
-| 1pm | 64% | 🟡 Moderate demand |
-| 2pm | 38% | 🟡 Moderate demand |
-| 3pm | 36% | 🟡 Moderate demand |
-| 4pm | 74% | ⚠️ Usually taken |
-| 5pm | 79% | ⚠️ Usually taken |
+| 11am | 75% | ⚠️ Usually taken |
+| 12pm | 70% | 🟡 Moderate demand |
+| 1pm | 65% | 🟡 Moderate demand |
+| 2pm | 40% | 🟡 Moderate demand |
+| 3pm | 38% | 🟡 Moderate demand |
+| 4pm | 75% | ⚠️ Usually taken |
+| 5pm | 80% | ⚠️ Usually taken |
 
 **Sunset Room**
 
@@ -135,13 +135,13 @@
 
 | Hour | Booking rate | Status |
 |------|-------------|--------|
-| 11am | 59% | 🟡 Moderate demand |
-| 12pm | 26% | ✅ Often available |
-| 1pm | 23% | ✅ Often available |
-| 2pm | 23% | ✅ Often available |
-| 3pm | 28% | ✅ Often available |
-| 4pm | 38% | 🟡 Moderate demand |
-| 5pm | 79% | ⚠️ Usually taken |
+| 11am | 60% | 🟡 Moderate demand |
+| 12pm | 28% | ✅ Often available |
+| 1pm | 25% | ✅ Often available |
+| 2pm | 25% | ✅ Often available |
+| 3pm | 30% | 🟡 Moderate demand |
+| 4pm | 40% | 🟡 Moderate demand |
+| 5pm | 80% | ⚠️ Usually taken |
 
 **Typical lead time at Woodinville:** median 28.0 days, p90 28.0 days
 
@@ -150,12 +150,12 @@
 
 | Hour | Booking rate | Status |
 |------|-------------|--------|
-| 11am | 69% | 🟡 Moderate demand |
-| 12pm | 59% | 🟡 Moderate demand |
-| 1pm | 21% | ✅ Often available |
-| 2pm | 41% | 🟡 Moderate demand |
-| 3pm | 46% | 🟡 Moderate demand |
-| 4pm | 54% | 🟡 Moderate demand |
+| 11am | 70% | 🟡 Moderate demand |
+| 12pm | 60% | 🟡 Moderate demand |
+| 1pm | 20% | ✅ Often available |
+| 2pm | 42% | 🟡 Moderate demand |
+| 3pm | 48% | 🟡 Moderate demand |
+| 4pm | 55% | 🟡 Moderate demand |
 | 5pm | 82% | ⚠️ Usually taken |
 
 **Typical lead time at Kingsgate:** median 28.0 days, p90 28.0 days
@@ -165,13 +165,13 @@
 
 | Hour | Booking rate | Status |
 |------|-------------|--------|
-| 11am | 64% | 🟡 Moderate demand |
-| 12pm | 64% | 🟡 Moderate demand |
-| 1pm | 54% | 🟡 Moderate demand |
-| 2pm | 44% | 🟡 Moderate demand |
-| 3pm | 44% | 🟡 Moderate demand |
-| 4pm | 56% | 🟡 Moderate demand |
-| 5pm | 59% | 🟡 Moderate demand |
+| 11am | 65% | 🟡 Moderate demand |
+| 12pm | 65% | 🟡 Moderate demand |
+| 1pm | 55% | 🟡 Moderate demand |
+| 2pm | 45% | 🟡 Moderate demand |
+| 3pm | 45% | 🟡 Moderate demand |
+| 4pm | 57% | 🟡 Moderate demand |
+| 5pm | 60% | 🟡 Moderate demand |
 
 **Typical lead time at Issaquah:** median 28.0 days, p90 28.0 days
 
@@ -183,9 +183,9 @@
 | 11am | 100% | ⚠️ Usually taken |
 | 12pm | 100% | ⚠️ Usually taken |
 | 1pm | 100% | ⚠️ Usually taken |
-| 2pm | 97% | ⚠️ Usually taken |
-| 3pm | 97% | ⚠️ Usually taken |
-| 4pm | 97% | ⚠️ Usually taken |
+| 2pm | 98% | ⚠️ Usually taken |
+| 3pm | 98% | ⚠️ Usually taken |
+| 4pm | 98% | ⚠️ Usually taken |
 | 5pm | 100% | ⚠️ Usually taken |
 
 **Meeting Room 2**
@@ -195,9 +195,9 @@
 | 11am | 100% | ⚠️ Usually taken |
 | 12pm | 100% | ⚠️ Usually taken |
 | 1pm | 100% | ⚠️ Usually taken |
-| 2pm | 97% | ⚠️ Usually taken |
-| 3pm | 97% | ⚠️ Usually taken |
-| 4pm | 97% | ⚠️ Usually taken |
+| 2pm | 98% | ⚠️ Usually taken |
+| 3pm | 98% | ⚠️ Usually taken |
+| 4pm | 98% | ⚠️ Usually taken |
 | 5pm | 100% | ⚠️ Usually taken |
 
 **Meeting Room 3**
@@ -207,9 +207,9 @@
 | 11am | 100% | ⚠️ Usually taken |
 | 12pm | 100% | ⚠️ Usually taken |
 | 1pm | 100% | ⚠️ Usually taken |
-| 2pm | 97% | ⚠️ Usually taken |
-| 3pm | 97% | ⚠️ Usually taken |
-| 4pm | 97% | ⚠️ Usually taken |
+| 2pm | 98% | ⚠️ Usually taken |
+| 3pm | 98% | ⚠️ Usually taken |
+| 4pm | 98% | ⚠️ Usually taken |
 | 5pm | 100% | ⚠️ Usually taken |
 
 **Meeting Room 4**
@@ -219,9 +219,9 @@
 | 11am | 100% | ⚠️ Usually taken |
 | 12pm | 100% | ⚠️ Usually taken |
 | 1pm | 100% | ⚠️ Usually taken |
-| 2pm | 97% | ⚠️ Usually taken |
-| 3pm | 97% | ⚠️ Usually taken |
-| 4pm | 97% | ⚠️ Usually taken |
+| 2pm | 98% | ⚠️ Usually taken |
+| 3pm | 98% | ⚠️ Usually taken |
+| 4pm | 98% | ⚠️ Usually taken |
 | 5pm | 100% | ⚠️ Usually taken |
 
 **Meeting Room 5**
@@ -231,9 +231,9 @@
 | 11am | 100% | ⚠️ Usually taken |
 | 12pm | 100% | ⚠️ Usually taken |
 | 1pm | 100% | ⚠️ Usually taken |
-| 2pm | 97% | ⚠️ Usually taken |
-| 3pm | 97% | ⚠️ Usually taken |
-| 4pm | 97% | ⚠️ Usually taken |
+| 2pm | 98% | ⚠️ Usually taken |
+| 3pm | 98% | ⚠️ Usually taken |
+| 4pm | 98% | ⚠️ Usually taken |
 | 5pm | 100% | ⚠️ Usually taken |
 
 **Typical lead time at Bellevue:** median 28.0 days, p90 28.0 days
@@ -242,17 +242,17 @@
 ## Booking Frequency by Library
 | Library | Bookings |
 |---------|---------|
-| bellevue | 60,737 |
-| redmond | 13,938 |
-| sammamish | 6,772 |
-| kingsgate | 526 |
-| issaquah | 507 |
-| woodinville | 433 |
+| bellevue | 61,002 |
+| redmond | 14,001 |
+| sammamish | 6,794 |
+| kingsgate | 528 |
+| issaquah | 508 |
+| woodinville | 434 |
 
 ## Data Quality Notes
-- Total records: 82,913
+- Total records: 83,267
 - Records missing `created` timestamp: 4,823
 - Lead time coverage: 100% of records have lead time data (direct or inferred)
-- Fresh-caught bookings (lead time accurate ±12h): 78,090
+- Fresh-caught bookings (lead time accurate ±12h): 78,444
 - Initial-batch bookings (lead time is lower bound — true lead may be longer): 4,823
 - Data maturity: 94% fresh — grows toward 100% as initial batch ages out
