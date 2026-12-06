@@ -4,8 +4,8 @@
 ## Dataset Summary
 | Metric | Value |
 |--------|-------|
-| Total records | 83,267 |
-| Date range | 2026-03-22 to 2027-01-02 |
+| Total records | 83,560 |
+| Date range | 2026-03-22 to 2027-01-03 |
 | Libraries | bellevue, issaquah, kingsgate, redmond, sammamish, woodinville |
 | Missing `created` (affects lead time) | 4,823 (6%) |
 
@@ -14,23 +14,23 @@
 |-----|---------|
 | Monday | 13,835 |
 | Tuesday | 16,447 |
-| Wednesday | 13,787 |
+| Wednesday | 13,790 |
 | Thursday | 5,973 |
-| Friday | 13,627 |
+| Friday | 13,628 |
 | Saturday | 9,875 |
-| Sunday | 9,723 |
+| Sunday | 10,012 |
 
 ## Booking Volume by Hour (All Libraries)
 | Hour | Bookings |
 |------|---------|
 | 10am | 6,262 |
-| 11am | 11,020 |
-| 12pm | 10,973 |
-| 1pm | 10,954 |
-| 2pm | 10,718 |
-| 3pm | 10,636 |
-| 4pm | 11,008 |
-| 5pm | 7,159 |
+| 11am | 11,077 |
+| 12pm | 11,020 |
+| 1pm | 11,000 |
+| 2pm | 10,745 |
+| 3pm | 10,670 |
+| 4pm | 11,062 |
+| 5pm | 7,187 |
 | 6pm | 2,973 |
 | 7pm | 1,564 |
 
@@ -41,25 +41,25 @@
 
 | Library | Median days | p25 | p75 | p90 | % same-day | N (direct / lower-bound) |
 |---------|------------|-----|-----|-----|------------|--------------------------|
-| bellevue | 28.0 | 28.0 | 28.0 | 28.0 | 0.0% | 61002 (57300 / 3702) |
-| issaquah | 28.0 | 7.8 | 28.0 | 28.0 | 15.4% | 508 (476 / 32) |
-| kingsgate | 28.0 | 9.8 | 28.0 | 28.0 | 18.0% | 528 (499 / 29) |
-| redmond | 28.0 | 28.0 | 28.0 | 28.0 | 0.9% | 14001 (13149 / 852) |
-| sammamish | 7.0 | 7.0 | 7.0 | 7.0 | 1.6% | 6794 (6616 / 178) |
+| bellevue | 28.0 | 28.0 | 28.0 | 28.0 | 0.0% | 61222 (57520 / 3702) |
+| issaquah | 28.0 | 8.0 | 28.0 | 28.0 | 15.3% | 510 (478 / 32) |
+| kingsgate | 28.0 | 10.0 | 28.0 | 28.0 | 17.9% | 530 (501 / 29) |
+| redmond | 28.0 | 28.0 | 28.0 | 28.0 | 0.9% | 14058 (13206 / 852) |
+| sammamish | 7.0 | 7.0 | 7.0 | 7.0 | 1.6% | 6806 (6628 / 178) |
 | woodinville | 28.0 | 6.0 | 28.0 | 28.0 | 19.4% | 434 (404 / 30) |
 
-*83,267 bookings total — 78,444 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
+*83,560 bookings total — 78,737 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
 
 ## Day × Hour Heatmap (Booking Counts)
 | Day | 10am | 11am | 12pm | 1pm | 2pm | 3pm | 4pm | 5pm | 6pm | 7pm |
 |-----|----|----|----|----|----|----|----|----|----|----|
 | Monday | 1825 | 1329 | 1523 | 2061 | 2009 | 2009 | 2052 | 1027 | 0 | 0 |
 | Tuesday | 736 | 1749 | 2173 | 1983 | 1990 | 1960 | 1852 | 1623 | 1562 | 819 |
-| Wednesday | 561 | 1668 | 1829 | 1514 | 1543 | 1516 | 1599 | 1401 | 1411 | 745 |
+| Wednesday | 561 | 1668 | 1829 | 1514 | 1543 | 1516 | 1602 | 1401 | 1411 | 745 |
 | Thursday | 1015 | 535 | 713 | 776 | 784 | 814 | 879 | 457 | 0 | 0 |
-| Friday | 2125 | 1677 | 1750 | 1766 | 1771 | 1809 | 1783 | 946 | 0 | 0 |
+| Friday | 2125 | 1677 | 1750 | 1766 | 1772 | 1809 | 1783 | 946 | 0 | 0 |
 | Saturday | 0 | 1995 | 1500 | 1397 | 1330 | 1241 | 1473 | 939 | 0 | 0 |
-| Sunday | 0 | 2067 | 1485 | 1457 | 1291 | 1287 | 1370 | 766 | 0 | 0 |
+| Sunday | 0 | 2124 | 1532 | 1503 | 1317 | 1321 | 1421 | 794 | 0 | 0 |
 
 ## Saturday Availability Windows
 *Based on 40 Saturdays observed (2026-03-28 to 2027-01-02):*
@@ -242,17 +242,17 @@
 ## Booking Frequency by Library
 | Library | Bookings |
 |---------|---------|
-| bellevue | 61,002 |
-| redmond | 14,001 |
-| sammamish | 6,794 |
-| kingsgate | 528 |
-| issaquah | 508 |
+| bellevue | 61,222 |
+| redmond | 14,058 |
+| sammamish | 6,806 |
+| kingsgate | 530 |
+| issaquah | 510 |
 | woodinville | 434 |
 
 ## Data Quality Notes
-- Total records: 83,267
+- Total records: 83,560
 - Records missing `created` timestamp: 4,823
 - Lead time coverage: 100% of records have lead time data (direct or inferred)
-- Fresh-caught bookings (lead time accurate ±12h): 78,444
+- Fresh-caught bookings (lead time accurate ±12h): 78,737
 - Initial-batch bookings (lead time is lower bound — true lead may be longer): 4,823
 - Data maturity: 94% fresh — grows toward 100% as initial batch ages out
