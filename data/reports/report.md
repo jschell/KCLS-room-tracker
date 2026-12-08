@@ -1,10 +1,10 @@
 # KCLS Room Monitor Report
-*Generated: 2026-12-07 UTC*
+*Generated: 2026-12-08 UTC*
 
 ## Dataset Summary
 | Metric | Value |
 |--------|-------|
-| Total records | 83,846 |
+| Total records | 83,849 |
 | Date range | 2026-03-22 to 2027-01-04 |
 | Libraries | bellevue, issaquah, kingsgate, redmond, sammamish, woodinville |
 | Missing `created` (affects lead time) | 4,823 (6%) |
@@ -18,7 +18,7 @@
 | Thursday | 5,973 |
 | Friday | 13,628 |
 | Saturday | 9,875 |
-| Sunday | 10,012 |
+| Sunday | 10,015 |
 
 ## Booking Volume by Hour (All Libraries)
 | Hour | Bookings |
@@ -27,7 +27,7 @@
 | 11am | 11,107 |
 | 12pm | 11,051 |
 | 1pm | 11,027 |
-| 2pm | 10,777 |
+| 2pm | 10,780 |
 | 3pm | 10,713 |
 | 4pm | 11,116 |
 | 5pm | 7,213 |
@@ -44,11 +44,11 @@
 | bellevue | 28.0 | 28.0 | 28.0 | 28.0 | 0.0% | 61417 (57715 / 3702) |
 | issaquah | 28.0 | 8.0 | 28.0 | 28.0 | 15.2% | 512 (480 / 32) |
 | kingsgate | 28.0 | 9.8 | 28.0 | 28.0 | 17.9% | 532 (503 / 29) |
-| redmond | 28.0 | 28.0 | 28.0 | 28.0 | 0.8% | 14127 (13275 / 852) |
+| redmond | 28.0 | 28.0 | 28.0 | 28.0 | 0.8% | 14130 (13278 / 852) |
 | sammamish | 7.0 | 7.0 | 7.0 | 7.0 | 1.6% | 6823 (6645 / 178) |
 | woodinville | 28.0 | 6.0 | 28.0 | 28.0 | 19.3% | 435 (405 / 30) |
 
-*83,846 bookings total — 79,023 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
+*83,849 bookings total — 79,026 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
 
 ## Day × Hour Heatmap (Booking Counts)
 | Day | 10am | 11am | 12pm | 1pm | 2pm | 3pm | 4pm | 5pm | 6pm | 7pm |
@@ -59,7 +59,7 @@
 | Thursday | 1015 | 535 | 713 | 776 | 784 | 814 | 879 | 457 | 0 | 0 |
 | Friday | 2125 | 1677 | 1750 | 1766 | 1772 | 1809 | 1783 | 946 | 0 | 0 |
 | Saturday | 0 | 1995 | 1500 | 1397 | 1330 | 1241 | 1473 | 939 | 0 | 0 |
-| Sunday | 0 | 2124 | 1532 | 1503 | 1317 | 1321 | 1421 | 794 | 0 | 0 |
+| Sunday | 0 | 2124 | 1532 | 1503 | 1320 | 1321 | 1421 | 794 | 0 | 0 |
 
 ## Saturday Availability Windows
 *Based on 40 Saturdays observed (2026-03-28 to 2027-01-02):*
@@ -243,16 +243,16 @@
 | Library | Bookings |
 |---------|---------|
 | bellevue | 61,417 |
-| redmond | 14,127 |
+| redmond | 14,130 |
 | sammamish | 6,823 |
 | kingsgate | 532 |
 | issaquah | 512 |
 | woodinville | 435 |
 
 ## Data Quality Notes
-- Total records: 83,846
+- Total records: 83,849
 - Records missing `created` timestamp: 4,823
 - Lead time coverage: 100% of records have lead time data (direct or inferred)
-- Fresh-caught bookings (lead time accurate ±12h): 79,023
+- Fresh-caught bookings (lead time accurate ±12h): 79,026
 - Initial-batch bookings (lead time is lower bound — true lead may be longer): 4,823
 - Data maturity: 94% fresh — grows toward 100% as initial batch ages out
