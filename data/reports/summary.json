@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T23:41:54.880552",
-  "total_records": 84885,
+  "generated_at": "2026-12-11T07:23:17.660877",
+  "total_records": 84887,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -285,14 +285,14 @@
     "issaquah": {
       "Meeting Room": {
         "11:00": {
-          "pct_booked": 0.65,
+          "pct_booked": 0.675,
           "n_saturdays": 40,
-          "n_booked": 26
+          "n_booked": 27
         },
         "12:00": {
-          "pct_booked": 0.65,
+          "pct_booked": 0.675,
           "n_saturdays": 40,
-          "n_booked": 26
+          "n_booked": 27
         },
         "13:00": {
           "pct_booked": 0.55,
@@ -523,8 +523,8 @@
     },
     {
       "library": "issaquah",
-      "n": 520,
-      "n_direct": 488,
+      "n": 521,
+      "n_direct": 489,
       "n_lb": 32,
       "median_days": 28.0,
       "p25": 8.0,
@@ -556,8 +556,8 @@
     },
     {
       "library": "sammamish",
-      "n": 6892,
-      "n_direct": 6714,
+      "n": 6893,
+      "n_direct": 6715,
       "n_lb": 178,
       "median_days": 7.0,
       "p25": 7.0,

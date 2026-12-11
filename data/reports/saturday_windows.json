@@ -269,14 +269,14 @@
   "issaquah": {
     "Meeting Room": {
       "11:00": {
-        "pct_booked": 0.65,
+        "pct_booked": 0.675,
         "n_saturdays": 40,
-        "n_booked": 26
+        "n_booked": 27
       },
       "12:00": {
-        "pct_booked": 0.65,
+        "pct_booked": 0.675,
         "n_saturdays": 40,
-        "n_booked": 26
+        "n_booked": 27
       },
       "13:00": {
         "pct_booked": 0.55,

@@ -84884,3 +84884,5 @@ fetch_date,booking_date,day_of_week,library,space_name,space_id,booking_id,title
 2026-12-10,2027-01-07,Thursday,bellevue,Meeting Room 5,17227,grid_17227_202701071700,,17:00,17:30,0.5,2026-12-10,28,grid_inferred
 2026-12-10,2026-12-13,Sunday,sammamish,Sunset Room,134490,grid_134490_202612131445,,14:45,15:30,0.75,2026-12-10,3,grid_inferred
 2026-12-10,2026-12-17,Thursday,sammamish,Sunset Room,134490,grid_134490_202612171200,,12:00,13:00,1.0,2026-12-10,7,grid_inferred
+2026-12-11,2027-01-03,Sunday,sammamish,Meeting Room,17254,grid_17254_202701031400,,14:00,15:30,1.5,2026-12-11,23,grid_inferred
+2026-12-11,2026-12-12,Saturday,issaquah,Meeting Room,17233,grid_17233_202612121100,,11:00,12:30,1.5,2026-12-11,1,grid_inferred
