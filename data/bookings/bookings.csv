@@ -85292,3 +85292,223 @@ fetch_date,booking_date,day_of_week,library,space_name,space_id,booking_id,title
 2026-12-12,2027-01-07,Thursday,woodinville,Meeting Room,17258,grid_17258_202701071500,,15:00,17:30,2.5,2026-12-12,26,grid_inferred
 2026-12-12,2026-12-12,Saturday,kingsgate,Meeting Room,17268,grid_17268_202612121130,,11:30,13:00,1.5,2026-12-12,0,grid_inferred
 2026-12-12,2026-12-12,Saturday,issaquah,Meeting Room,17233,grid_17233_202612121130,,11:30,12:30,1.0,2026-12-12,0,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091100,,11:00,12:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091130,,11:30,12:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091200,,12:00,13:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091230,,12:30,13:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091300,,13:00,14:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091330,,13:30,14:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091400,,14:00,15:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091430,,14:30,17:00,2.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091630,,16:30,17:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 1,17228,grid_17228_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091100,,11:00,12:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091130,,11:30,12:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091200,,12:00,13:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091230,,12:30,13:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091300,,13:00,14:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091330,,13:30,14:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091400,,14:00,15:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091430,,14:30,17:00,2.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091630,,16:30,17:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,East Meeting Room 2,17229,grid_17229_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091100,,11:00,12:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091130,,11:30,12:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091200,,12:00,13:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091230,,12:30,13:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091300,,13:00,14:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091330,,13:30,14:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091400,,14:00,15:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091430,,14:30,17:00,2.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091630,,16:30,17:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,redmond,Conference Room,17230,grid_17230_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,sammamish,Meeting Room,17254,grid_17254_202701091100,,11:00,13:30,2.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,sammamish,Meeting Room,17254,grid_17254_202701091600,,16:00,17:30,1.5,2026-12-12,28,grid_inferred
+2026-12-12,2026-12-18,Friday,sammamish,Sunset Room,134490,grid_134490_202612181200,,12:00,14:15,2.25,2026-12-12,6,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191100,,11:00,11:15,0.25,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191100,,11:00,11:30,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191115,,11:15,11:45,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191130,,11:30,12:00,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191145,,11:45,12:15,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191200,,12:00,12:30,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191215,,12:15,12:45,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191230,,12:30,13:00,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191245,,12:45,13:15,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191300,,13:00,13:30,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191315,,13:15,13:45,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191330,,13:30,14:00,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191345,,13:45,14:15,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191400,,14:00,14:30,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191415,,14:15,14:45,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191430,,14:30,15:00,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191445,,14:45,16:45,2.0,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191630,,16:30,17:00,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191645,,16:45,17:15,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191700,,17:00,17:30,0.5,2026-12-12,7,grid_inferred
+2026-12-12,2026-12-19,Saturday,sammamish,Sunset Room,134490,grid_134490_202612191715,,17:15,17:30,0.25,2026-12-12,7,grid_inferred
+2026-12-12,2027-01-09,Saturday,woodinville,Meeting Room,17258,grid_17258_202701091100,,11:00,12:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,woodinville,Meeting Room,17258,grid_17258_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2026-12-12,Saturday,kingsgate,Meeting Room,17268,grid_17268_202612121630,,16:30,17:30,1.0,2026-12-12,0,grid_inferred
+2026-12-12,2027-01-09,Saturday,issaquah,Meeting Room,17233,grid_17233_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091100,,11:00,12:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091130,,11:30,12:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091200,,12:00,13:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091230,,12:30,13:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091230,,12:30,13:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091230,,12:30,13:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091300,,13:00,14:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091330,,13:30,14:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091400,,14:00,14:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091400,,14:00,15:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091430,,14:30,15:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091430,,14:30,15:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091500,,15:00,15:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091500,,15:00,16:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091530,,15:30,16:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091530,,15:30,16:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091600,,16:00,16:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091600,,16:00,17:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091630,,16:30,17:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091630,,16:30,17:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 1,17223,grid_17223_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091100,,11:00,12:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091130,,11:30,12:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091200,,12:00,13:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091230,,12:30,13:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091230,,12:30,13:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091230,,12:30,13:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091300,,13:00,14:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091330,,13:30,14:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091400,,14:00,14:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091400,,14:00,15:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091430,,14:30,15:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091430,,14:30,15:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091500,,15:00,15:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091500,,15:00,16:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091530,,15:30,16:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091530,,15:30,16:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091600,,16:00,16:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091600,,16:00,17:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091630,,16:30,17:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091630,,16:30,17:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 2,17225,grid_17225_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091100,,11:00,12:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091130,,11:30,12:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091200,,12:00,13:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091230,,12:30,13:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091230,,12:30,13:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091230,,12:30,13:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091300,,13:00,14:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091330,,13:30,14:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091400,,14:00,14:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091400,,14:00,15:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091430,,14:30,15:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091430,,14:30,15:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091500,,15:00,15:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091500,,15:00,16:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091530,,15:30,16:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091530,,15:30,16:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091600,,16:00,16:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091600,,16:00,17:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091630,,16:30,17:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091630,,16:30,17:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 3,17226,grid_17226_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091100,,11:00,12:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091130,,11:30,12:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091200,,12:00,13:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091230,,12:30,13:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091230,,12:30,13:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091230,,12:30,13:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091300,,13:00,14:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091330,,13:30,14:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091400,,14:00,14:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091400,,14:00,15:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091430,,14:30,15:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091430,,14:30,15:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091500,,15:00,15:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091500,,15:00,16:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091530,,15:30,16:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091530,,15:30,16:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091600,,16:00,16:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091600,,16:00,17:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091630,,16:30,17:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091630,,16:30,17:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 4,176330,grid_176330_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091100,,11:00,11:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091100,,11:00,12:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091130,,11:30,12:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091130,,11:30,12:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091200,,12:00,12:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091200,,12:00,13:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091230,,12:30,13:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091230,,12:30,13:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091230,,12:30,13:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091300,,13:00,14:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091330,,13:30,14:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091400,,14:00,14:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091400,,14:00,15:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091430,,14:30,15:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091430,,14:30,15:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091500,,15:00,15:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091500,,15:00,16:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091530,,15:30,16:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091530,,15:30,16:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091600,,16:00,16:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091600,,16:00,17:00,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091630,,16:30,17:00,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091630,,16:30,17:30,1.0,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred
+2026-12-12,2027-01-09,Saturday,bellevue,Meeting Room 5,17227,grid_17227_202701091700,,17:00,17:30,0.5,2026-12-12,28,grid_inferred

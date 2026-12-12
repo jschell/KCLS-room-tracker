@@ -2,266 +2,266 @@
   "redmond": {
     "East Meeting Room 1": {
       "11:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "12:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "13:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "14:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "15:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "16:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "17:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       }
     },
     "East Meeting Room 2": {
       "11:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "12:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "13:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "14:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "15:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "16:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "17:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       }
     },
     "Conference Room": {
       "11:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "12:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "13:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "14:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "15:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "16:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "17:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       }
     }
   },
   "sammamish": {
     "Meeting Room": {
       "11:00": {
-        "pct_booked": 0.75,
-        "n_saturdays": 40,
-        "n_booked": 30
+        "pct_booked": 0.7561,
+        "n_saturdays": 41,
+        "n_booked": 31
       },
       "12:00": {
-        "pct_booked": 0.7,
-        "n_saturdays": 40,
-        "n_booked": 28
+        "pct_booked": 0.7073,
+        "n_saturdays": 41,
+        "n_booked": 29
       },
       "13:00": {
-        "pct_booked": 0.65,
-        "n_saturdays": 40,
-        "n_booked": 26
+        "pct_booked": 0.6585,
+        "n_saturdays": 41,
+        "n_booked": 27
       },
       "14:00": {
-        "pct_booked": 0.4,
-        "n_saturdays": 40,
+        "pct_booked": 0.3902,
+        "n_saturdays": 41,
         "n_booked": 16
       },
       "15:00": {
-        "pct_booked": 0.375,
-        "n_saturdays": 40,
+        "pct_booked": 0.3659,
+        "n_saturdays": 41,
         "n_booked": 15
       },
       "16:00": {
-        "pct_booked": 0.75,
-        "n_saturdays": 40,
-        "n_booked": 30
+        "pct_booked": 0.7561,
+        "n_saturdays": 41,
+        "n_booked": 31
       },
       "17:00": {
-        "pct_booked": 0.8,
-        "n_saturdays": 40,
-        "n_booked": 32
+        "pct_booked": 0.8049,
+        "n_saturdays": 41,
+        "n_booked": 33
       }
     },
     "Sunset Room": {
       "11:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "12:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "13:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "14:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "15:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "16:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       },
       "17:00": {
-        "pct_booked": 0.925,
-        "n_saturdays": 40,
-        "n_booked": 37
+        "pct_booked": 0.9268,
+        "n_saturdays": 41,
+        "n_booked": 38
       }
     }
   },
   "woodinville": {
     "Meeting Room": {
       "11:00": {
-        "pct_booked": 0.6,
-        "n_saturdays": 40,
-        "n_booked": 24
+        "pct_booked": 0.6098,
+        "n_saturdays": 41,
+        "n_booked": 25
       },
       "12:00": {
-        "pct_booked": 0.275,
-        "n_saturdays": 40,
+        "pct_booked": 0.2683,
+        "n_saturdays": 41,
         "n_booked": 11
       },
       "13:00": {
-        "pct_booked": 0.25,
-        "n_saturdays": 40,
+        "pct_booked": 0.2439,
+        "n_saturdays": 41,
         "n_booked": 10
       },
       "14:00": {
-        "pct_booked": 0.25,
-        "n_saturdays": 40,
+        "pct_booked": 0.2439,
+        "n_saturdays": 41,
         "n_booked": 10
       },
       "15:00": {
-        "pct_booked": 0.3,
-        "n_saturdays": 40,
+        "pct_booked": 0.2927,
+        "n_saturdays": 41,
         "n_booked": 12
       },
       "16:00": {
-        "pct_booked": 0.4,
-        "n_saturdays": 40,
+        "pct_booked": 0.3902,
+        "n_saturdays": 41,
         "n_booked": 16
       },
       "17:00": {
-        "pct_booked": 0.8,
-        "n_saturdays": 40,
-        "n_booked": 32
+        "pct_booked": 0.8049,
+        "n_saturdays": 41,
+        "n_booked": 33
       }
     }
   },
   "kingsgate": {
     "Meeting Room": {
       "11:00": {
-        "pct_booked": 0.7,
-        "n_saturdays": 40,
+        "pct_booked": 0.6829,
+        "n_saturdays": 41,
         "n_booked": 28
       },
       "12:00": {
-        "pct_booked": 0.6,
-        "n_saturdays": 40,
+        "pct_booked": 0.5854,
+        "n_saturdays": 41,
         "n_booked": 24
       },
       "13:00": {
-        "pct_booked": 0.2,
-        "n_saturdays": 40,
+        "pct_booked": 0.1951,
+        "n_saturdays": 41,
         "n_booked": 8
       },
       "14:00": {
-        "pct_booked": 0.425,
-        "n_saturdays": 40,
+        "pct_booked": 0.4146,
+        "n_saturdays": 41,
         "n_booked": 17
       },
       "15:00": {
-        "pct_booked": 0.475,
-        "n_saturdays": 40,
+        "pct_booked": 0.4634,
+        "n_saturdays": 41,
         "n_booked": 19
       },
       "16:00": {
-        "pct_booked": 0.55,
-        "n_saturdays": 40,
+        "pct_booked": 0.5366,
+        "n_saturdays": 41,
         "n_booked": 22
       },
       "17:00": {
-        "pct_booked": 0.825,
-        "n_saturdays": 40,
+        "pct_booked": 0.8049,
+        "n_saturdays": 41,
         "n_booked": 33
       }
     }
@@ -269,38 +269,38 @@
   "issaquah": {
     "Meeting Room": {
       "11:00": {
-        "pct_booked": 0.675,
-        "n_saturdays": 40,
-        "n_booked": 27
+        "pct_booked": 0.6829,
+        "n_saturdays": 41,
+        "n_booked": 28
       },
       "12:00": {
-        "pct_booked": 0.675,
-        "n_saturdays": 40,
+        "pct_booked": 0.6585,
+        "n_saturdays": 41,
         "n_booked": 27
       },
       "13:00": {
-        "pct_booked": 0.55,
-        "n_saturdays": 40,
+        "pct_booked": 0.5366,
+        "n_saturdays": 41,
         "n_booked": 22
       },
       "14:00": {
-        "pct_booked": 0.45,
-        "n_saturdays": 40,
+        "pct_booked": 0.439,
+        "n_saturdays": 41,
         "n_booked": 18
       },
       "15:00": {
-        "pct_booked": 0.45,
-        "n_saturdays": 40,
+        "pct_booked": 0.439,
+        "n_saturdays": 41,
         "n_booked": 18
       },
       "16:00": {
-        "pct_booked": 0.575,
-        "n_saturdays": 40,
+        "pct_booked": 0.561,
+        "n_saturdays": 41,
         "n_booked": 23
       },
       "17:00": {
-        "pct_booked": 0.6,
-        "n_saturdays": 40,
+        "pct_booked": 0.5854,
+        "n_saturdays": 41,
         "n_booked": 24
       }
     }
@@ -309,186 +309,186 @@
     "Meeting Room 1": {
       "11:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "12:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "13:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "14:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "15:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "16:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "17:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       }
     },
     "Meeting Room 2": {
       "11:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "12:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "13:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "14:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "15:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "16:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "17:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       }
     },
     "Meeting Room 3": {
       "11:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "12:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "13:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "14:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "15:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "16:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "17:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       }
     },
     "Meeting Room 4": {
       "11:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "12:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "13:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "14:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "15:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "16:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "17:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       }
     },
     "Meeting Room 5": {
       "11:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "12:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "13:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       },
       "14:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "15:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "16:00": {
-        "pct_booked": 0.975,
-        "n_saturdays": 40,
-        "n_booked": 39
+        "pct_booked": 0.9756,
+        "n_saturdays": 41,
+        "n_booked": 40
       },
       "17:00": {
         "pct_booked": 1.0,
-        "n_saturdays": 40,
-        "n_booked": 40
+        "n_saturdays": 41,
+        "n_booked": 41
       }
     }
   }
