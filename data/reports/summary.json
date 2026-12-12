@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T11:51:07.288139",
-  "total_records": 85261,
+  "generated_at": "2026-12-12T00:03:47.611883",
+  "total_records": 85291,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -545,19 +545,19 @@
     },
     {
       "library": "redmond",
-      "n": 14301,
-      "n_direct": 13449,
+      "n": 14328,
+      "n_direct": 13476,
       "n_lb": 852,
       "median_days": 28.0,
       "p25": 28.0,
       "p75": 28.0,
       "p90": 28.0,
-      "pct_same_day": 0.9
+      "pct_same_day": 1.0
     },
     {
       "library": "sammamish",
-      "n": 6909,
-      "n_direct": 6731,
+      "n": 6911,
+      "n_direct": 6733,
       "n_lb": 178,
       "median_days": 7.0,
       "p25": 7.0,
@@ -567,8 +567,8 @@
     },
     {
       "library": "woodinville",
-      "n": 443,
-      "n_direct": 413,
+      "n": 444,
+      "n_direct": 414,
       "n_lb": 30,
       "median_days": 28.0,
       "p25": 6.0,
