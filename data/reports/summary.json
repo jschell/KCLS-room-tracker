@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T22:51:59.723215",
-  "total_records": 85514,
+  "generated_at": "2026-12-13T05:46:28.289655",
+  "total_records": 85518,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -545,8 +545,8 @@
     },
     {
       "library": "redmond",
-      "n": 14370,
-      "n_direct": 13518,
+      "n": 14373,
+      "n_direct": 13521,
       "n_lb": 852,
       "median_days": 28.0,
       "p25": 28.0,
@@ -556,8 +556,8 @@
     },
     {
       "library": "sammamish",
-      "n": 6936,
-      "n_direct": 6758,
+      "n": 6937,
+      "n_direct": 6759,
       "n_lb": 178,
       "median_days": 7.0,
       "p25": 7.0,
