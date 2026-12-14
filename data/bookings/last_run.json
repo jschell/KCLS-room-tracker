@@ -1,10 +1,10 @@
 {
   "run_date": "2026-12-14",
-  "run_time": "05:22:44",
+  "run_time": "10:19:46",
   "range_start": "2026-12-14",
   "range_end": "2027-01-12",
-  "total_fetched": 6323,
-  "new_written": 1,
+  "total_fetched": 6581,
+  "new_written": 358,
   "libraries_scraped": [
     "redmond",
     "sammamish",
