@@ -86533,3 +86533,13 @@ fetch_date,booking_date,day_of_week,library,space_name,space_id,booking_id,title
 2026-12-15,2027-01-12,Tuesday,bellevue,Meeting Room 5,17227,grid_17227_202701121900,,19:00,19:30,0.5,2026-12-15,28,grid_inferred
 2026-12-15,2027-01-12,Tuesday,bellevue,Meeting Room 5,17227,grid_17227_202701121900,,19:00,19:30,0.5,2026-12-15,28,grid_inferred
 2026-12-15,2027-01-12,Tuesday,bellevue,Meeting Room 5,17227,grid_17227_202701121900,,19:00,19:30,0.5,2026-12-15,28,grid_inferred
+2026-12-16,2027-01-11,Monday,sammamish,Meeting Room,17254,grid_17254_202701111400,,14:00,17:30,3.5,2026-12-16,26,grid_inferred
+2026-12-16,2026-12-18,Friday,sammamish,Sunset Room,134490,grid_134490_202612181215,,12:15,12:45,0.5,2026-12-16,2,grid_inferred
+2026-12-16,2026-12-18,Friday,sammamish,Sunset Room,134490,grid_134490_202612181230,,12:30,13:00,0.5,2026-12-16,2,grid_inferred
+2026-12-16,2026-12-18,Friday,sammamish,Sunset Room,134490,grid_134490_202612181245,,12:45,13:15,0.5,2026-12-16,2,grid_inferred
+2026-12-16,2026-12-18,Friday,sammamish,Sunset Room,134490,grid_134490_202612181300,,13:00,13:30,0.5,2026-12-16,2,grid_inferred
+2026-12-16,2026-12-18,Friday,sammamish,Sunset Room,134490,grid_134490_202612181315,,13:15,13:45,0.5,2026-12-16,2,grid_inferred
+2026-12-16,2026-12-18,Friday,sammamish,Sunset Room,134490,grid_134490_202612181330,,13:30,14:00,0.5,2026-12-16,2,grid_inferred
+2026-12-16,2026-12-18,Friday,sammamish,Sunset Room,134490,grid_134490_202612181345,,13:45,14:15,0.5,2026-12-16,2,grid_inferred
+2026-12-16,2026-12-16,Wednesday,issaquah,Meeting Room,17233,grid_17233_202612161400,,14:00,16:00,2.0,2026-12-16,0,grid_inferred
+2026-12-16,2027-01-12,Tuesday,issaquah,Meeting Room,17233,grid_17233_202701121400,,14:00,15:00,1.0,2026-12-16,27,grid_inferred
