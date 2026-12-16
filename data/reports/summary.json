@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T17:43:22.547602",
-  "total_records": 86960,
+  "generated_at": "2026-12-16T22:27:03.267614",
+  "total_records": 86962,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -523,8 +523,8 @@
     },
     {
       "library": "issaquah",
-      "n": 535,
-      "n_direct": 503,
+      "n": 536,
+      "n_direct": 504,
       "n_lb": 32,
       "median_days": 28.0,
       "p25": 7.0,
@@ -534,11 +534,11 @@
     },
     {
       "library": "kingsgate",
-      "n": 551,
-      "n_direct": 522,
+      "n": 552,
+      "n_direct": 523,
       "n_lb": 29,
       "median_days": 28.0,
-      "p25": 8.5,
+      "p25": 8.8,
       "p75": 28.0,
       "p90": 28.0,
       "pct_same_day": 18.5
