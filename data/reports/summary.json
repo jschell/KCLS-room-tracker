@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T22:27:03.267614",
-  "total_records": 86962,
+  "generated_at": "2026-12-17T02:55:38.711993",
+  "total_records": 86963,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -556,8 +556,8 @@
     },
     {
       "library": "sammamish",
-      "n": 7084,
-      "n_direct": 6906,
+      "n": 7085,
+      "n_direct": 6907,
       "n_lb": 178,
       "median_days": 7.0,
       "p25": 7.0,
