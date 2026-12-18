@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T19:28:37.652641",
-  "total_records": 87107,
+  "generated_at": "2026-12-18T01:51:46.985549",
+  "total_records": 87108,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -523,11 +523,11 @@
     },
     {
       "library": "issaquah",
-      "n": 538,
-      "n_direct": 506,
+      "n": 539,
+      "n_direct": 507,
       "n_lb": 32,
       "median_days": 28.0,
-      "p25": 7.2,
+      "p25": 7.5,
       "p75": 28.0,
       "p90": 28.0,
       "pct_same_day": 15.8
