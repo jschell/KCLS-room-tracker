@@ -87465,3 +87465,5 @@ fetch_date,booking_date,day_of_week,library,space_name,space_id,booking_id,title
 2026-12-18,2027-01-15,Friday,bellevue,Meeting Room 5,17227,grid_17227_202701151700,,17:00,17:30,0.5,2026-12-18,28,grid_inferred
 2026-12-18,2027-01-15,Friday,bellevue,Meeting Room 5,17227,grid_17227_202701151700,,17:00,17:30,0.5,2026-12-18,28,grid_inferred
 2026-12-18,2026-12-28,Monday,issaquah,Meeting Room,17233,grid_17233_202612281530,,15:30,17:30,2.0,2026-12-18,10,grid_inferred
+2026-12-19,2026-12-21,Monday,woodinville,Meeting Room,17258,grid_17258_202612211600,,16:00,17:30,1.5,2026-12-19,2,grid_inferred
+2026-12-19,2026-12-22,Tuesday,issaquah,Meeting Room,17233,grid_17233_202612221700,,17:00,19:30,2.5,2026-12-19,3,grid_inferred
