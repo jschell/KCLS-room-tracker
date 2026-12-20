@@ -1,10 +1,10 @@
 # KCLS Room Monitor Report
-*Generated: 2026-12-19 UTC*
+*Generated: 2026-12-20 UTC*
 
 ## Dataset Summary
 | Metric | Value |
 |--------|-------|
-| Total records | 87,698 |
+| Total records | 87,699 |
 | Date range | 2026-03-22 to 2027-01-16 |
 | Libraries | bellevue, issaquah, kingsgate, redmond, sammamish, woodinville |
 | Missing `created` (affects lead time) | 4,823 (5%) |
@@ -17,7 +17,7 @@
 | Wednesday | 14,623 |
 | Thursday | 6,252 |
 | Friday | 14,369 |
-| Saturday | 10,359 |
+| Saturday | 10,360 |
 | Sunday | 10,213 |
 
 ## Booking Volume by Hour (All Libraries)
@@ -28,7 +28,7 @@
 | 12pm | 11,523 |
 | 1pm | 11,482 |
 | 2pm | 11,258 |
-| 3pm | 11,167 |
+| 3pm | 11,168 |
 | 4pm | 11,600 |
 | 5pm | 7,542 |
 | 6pm | 3,125 |
@@ -42,13 +42,13 @@
 | Library | Median days | p25 | p75 | p90 | % same-day | N (direct / lower-bound) |
 |---------|------------|-----|-----|-----|------------|--------------------------|
 | bellevue | 28.0 | 28.0 | 28.0 | 28.0 | 0.0% | 64342 (60640 / 3702) |
-| issaquah | 28.0 | 7.5 | 28.0 | 28.0 | 15.7% | 543 (511 / 32) |
+| issaquah | 28.0 | 7.8 | 28.0 | 28.0 | 15.6% | 544 (512 / 32) |
 | kingsgate | 28.0 | 9.0 | 28.0 | 28.0 | 18.3% | 556 (527 / 29) |
 | redmond | 28.0 | 28.0 | 28.0 | 28.0 | 1.0% | 14688 (13836 / 852) |
 | sammamish | 7.0 | 7.0 | 7.0 | 7.0 | 1.6% | 7111 (6933 / 178) |
 | woodinville | 28.0 | 6.0 | 28.0 | 28.0 | 19.0% | 458 (428 / 30) |
 
-*87,698 bookings total — 82,875 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
+*87,699 bookings total — 82,876 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
 
 ## Day × Hour Heatmap (Booking Counts)
 | Day | 10am | 11am | 12pm | 1pm | 2pm | 3pm | 4pm | 5pm | 6pm | 7pm |
@@ -58,7 +58,7 @@
 | Wednesday | 673 | 1763 | 1921 | 1602 | 1638 | 1601 | 1688 | 1474 | 1481 | 782 |
 | Thursday | 1059 | 555 | 740 | 809 | 824 | 859 | 925 | 481 | 0 | 0 |
 | Friday | 2227 | 1758 | 1837 | 1856 | 1881 | 1917 | 1893 | 1000 | 0 | 0 |
-| Saturday | 0 | 2108 | 1584 | 1463 | 1391 | 1287 | 1538 | 988 | 0 | 0 |
+| Saturday | 0 | 2108 | 1584 | 1463 | 1391 | 1288 | 1538 | 988 | 0 | 0 |
 | Sunday | 0 | 2173 | 1564 | 1536 | 1342 | 1341 | 1443 | 814 | 0 | 0 |
 
 ## Saturday Availability Windows
@@ -246,13 +246,13 @@
 | redmond | 14,688 |
 | sammamish | 7,111 |
 | kingsgate | 556 |
-| issaquah | 543 |
+| issaquah | 544 |
 | woodinville | 458 |
 
 ## Data Quality Notes
-- Total records: 87,698
+- Total records: 87,699
 - Records missing `created` timestamp: 4,823
 - Lead time coverage: 100% of records have lead time data (direct or inferred)
-- Fresh-caught bookings (lead time accurate ±12h): 82,875
+- Fresh-caught bookings (lead time accurate ±12h): 82,876
 - Initial-batch bookings (lead time is lower bound — true lead may be longer): 4,823
 - Data maturity: 95% fresh — grows toward 100% as initial batch ages out
