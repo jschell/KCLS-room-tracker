@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T12:59:33.366669",
-  "total_records": 87949,
+  "generated_at": "2026-12-20T18:58:34.944222",
+  "total_records": 87958,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -523,8 +523,8 @@
     },
     {
       "library": "issaquah",
-      "n": 545,
-      "n_direct": 513,
+      "n": 546,
+      "n_direct": 514,
       "n_lb": 32,
       "median_days": 28.0,
       "p25": 8.0,
@@ -556,14 +556,14 @@
     },
     {
       "library": "sammamish",
-      "n": 7133,
-      "n_direct": 6955,
+      "n": 7141,
+      "n_direct": 6963,
       "n_lb": 178,
       "median_days": 7.0,
       "p25": 7.0,
       "p75": 7.0,
       "p90": 7.0,
-      "pct_same_day": 1.6
+      "pct_same_day": 1.7
     },
     {
       "library": "woodinville",
