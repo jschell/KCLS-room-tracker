@@ -4,7 +4,7 @@
 ## Dataset Summary
 | Metric | Value |
 |--------|-------|
-| Total records | 91,030 |
+| Total records | 91,033 |
 | Date range | 2026-03-22 to 2027-01-27 |
 | Libraries | bellevue, issaquah, kingsgate, redmond, sammamish, woodinville |
 | Missing `created` (affects lead time) | 4,823 (5%) |
@@ -15,22 +15,22 @@
 | Monday | 14,859 |
 | Tuesday | 18,309 |
 | Wednesday | 15,449 |
-| Thursday | 6,402 |
+| Thursday | 6,403 |
 | Friday | 14,704 |
-| Saturday | 10,648 |
+| Saturday | 10,650 |
 | Sunday | 10,659 |
 
 ## Booking Volume by Hour (All Libraries)
 | Hour | Bookings |
 |------|---------|
 | 10am | 7,125 |
-| 11am | 12,049 |
+| 11am | 12,050 |
 | 12pm | 11,935 |
 | 1pm | 11,854 |
 | 2pm | 11,643 |
-| 3pm | 11,566 |
+| 3pm | 11,567 |
 | 4pm | 12,011 |
-| 5pm | 7,836 |
+| 5pm | 7,837 |
 | 6pm | 3,282 |
 | 7pm | 1,729 |
 
@@ -46,9 +46,9 @@
 | kingsgate | 28.0 | 9.2 | 28.0 | 28.0 | 18.3% | 574 (545 / 29) |
 | redmond | 28.0 | 28.0 | 28.0 | 28.0 | 1.0% | 15183 (14331 / 852) |
 | sammamish | 7.0 | 7.0 | 7.0 | 7.0 | 1.7% | 7449 (7271 / 178) |
-| woodinville | 28.0 | 6.0 | 28.0 | 28.0 | 18.8% | 473 (443 / 30) |
+| woodinville | 28.0 | 6.8 | 28.0 | 28.0 | 18.7% | 476 (446 / 30) |
 
-*91,030 bookings total — 86,207 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
+*91,033 bookings total — 86,210 fresh-caught (accurate), 4,823 initial batch (lower bounds). Accuracy improves as the dataset matures.*
 
 ## Day × Hour Heatmap (Booking Counts)
 | Day | 10am | 11am | 12pm | 1pm | 2pm | 3pm | 4pm | 5pm | 6pm | 7pm |
@@ -56,9 +56,9 @@
 | Monday | 1971 | 1435 | 1644 | 2194 | 2144 | 2153 | 2207 | 1111 | 0 | 0 |
 | Tuesday | 1012 | 1969 | 2381 | 2167 | 2179 | 2152 | 2043 | 1780 | 1723 | 903 |
 | Wednesday | 780 | 1841 | 2003 | 1686 | 1729 | 1689 | 1778 | 1558 | 1559 | 826 |
-| Thursday | 1084 | 564 | 750 | 825 | 850 | 885 | 951 | 493 | 0 | 0 |
+| Thursday | 1084 | 564 | 750 | 825 | 850 | 886 | 951 | 493 | 0 | 0 |
 | Friday | 2278 | 1798 | 1878 | 1899 | 1933 | 1960 | 1937 | 1021 | 0 | 0 |
-| Saturday | 0 | 2164 | 1630 | 1506 | 1432 | 1325 | 1578 | 1013 | 0 | 0 |
+| Saturday | 0 | 2165 | 1630 | 1506 | 1432 | 1325 | 1578 | 1014 | 0 | 0 |
 | Sunday | 0 | 2278 | 1649 | 1577 | 1376 | 1402 | 1517 | 860 | 0 | 0 |
 
 ## Saturday Availability Windows
@@ -135,13 +135,13 @@
 
 | Hour | Booking rate | Status |
 |------|-------------|--------|
-| 11am | 60% | 🟡 Moderate demand |
+| 11am | 63% | 🟡 Moderate demand |
 | 12pm | 26% | ✅ Often available |
 | 1pm | 23% | ✅ Often available |
 | 2pm | 23% | ✅ Often available |
 | 3pm | 28% | ✅ Often available |
 | 4pm | 37% | 🟡 Moderate demand |
-| 5pm | 77% | ⚠️ Usually taken |
+| 5pm | 79% | ⚠️ Usually taken |
 
 **Typical lead time at Woodinville:** median 28.0 days, p90 28.0 days
 
@@ -247,12 +247,12 @@
 | sammamish | 7,449 |
 | kingsgate | 574 |
 | issaquah | 564 |
-| woodinville | 473 |
+| woodinville | 476 |
 
 ## Data Quality Notes
-- Total records: 91,030
+- Total records: 91,033
 - Records missing `created` timestamp: 4,823
 - Lead time coverage: 100% of records have lead time data (direct or inferred)
-- Fresh-caught bookings (lead time accurate ±12h): 86,207
+- Fresh-caught bookings (lead time accurate ±12h): 86,210
 - Initial-batch bookings (lead time is lower bound — true lead may be longer): 4,823
 - Data maturity: 95% fresh — grows toward 100% as initial batch ages out

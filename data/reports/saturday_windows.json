@@ -191,9 +191,9 @@
   "woodinville": {
     "Meeting Room": {
       "11:00": {
-        "pct_booked": 0.6047,
+        "pct_booked": 0.6279,
         "n_saturdays": 43,
-        "n_booked": 26
+        "n_booked": 27
       },
       "12:00": {
         "pct_booked": 0.2558,
@@ -221,9 +221,9 @@
         "n_booked": 16
       },
       "17:00": {
-        "pct_booked": 0.7674,
+        "pct_booked": 0.7907,
         "n_saturdays": 43,
-        "n_booked": 33
+        "n_booked": 34
       }
     }
   },

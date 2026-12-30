@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T14:50:04.283584",
-  "total_records": 91030,
+  "generated_at": "2026-12-30T23:29:54.982784",
+  "total_records": 91033,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -207,9 +207,9 @@
     "woodinville": {
       "Meeting Room": {
         "11:00": {
-          "pct_booked": 0.6047,
+          "pct_booked": 0.6279,
           "n_saturdays": 43,
-          "n_booked": 26
+          "n_booked": 27
         },
         "12:00": {
           "pct_booked": 0.2558,
@@ -237,9 +237,9 @@
           "n_booked": 16
         },
         "17:00": {
-          "pct_booked": 0.7674,
+          "pct_booked": 0.7907,
           "n_saturdays": 43,
-          "n_booked": 33
+          "n_booked": 34
         }
       }
     },
@@ -567,14 +567,14 @@
     },
     {
       "library": "woodinville",
-      "n": 473,
-      "n_direct": 443,
+      "n": 476,
+      "n_direct": 446,
       "n_lb": 30,
       "median_days": 28.0,
-      "p25": 6.0,
+      "p25": 6.8,
       "p75": 28.0,
       "p90": 28.0,
-      "pct_same_day": 18.8
+      "pct_same_day": 18.7
     }
   ]
 }
