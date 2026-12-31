@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T15:00:15.621063",
-  "total_records": 91166,
+  "generated_at": "2026-12-31T21:08:43.722832",
+  "total_records": 91167,
   "missing_created": 4823,
   "libraries": [
     "bellevue",
@@ -567,14 +567,14 @@
     },
     {
       "library": "woodinville",
-      "n": 477,
-      "n_direct": 447,
+      "n": 478,
+      "n_direct": 448,
       "n_lb": 30,
       "median_days": 28.0,
       "p25": 7.0,
       "p75": 28.0,
       "p90": 28.0,
-      "pct_same_day": 18.7
+      "pct_same_day": 18.6
     }
   ]
 }
